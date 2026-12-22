@@ -1,6 +1,6 @@
 # Agent notes: indiana_cocorahs_mrms
 
-Public GitHub. MIT. Question: Does RadarOnly MRMS match CoCoRaHS daily rain at held-out Indiana stations?
+Public GitHub. MITNC-1.0. Question: Does RadarOnly MRMS match CoCoRaHS daily rain at held-out Indiana stations?
 
 Live answer at `ac36f0f`: MRMS RadarOnly is close; a tree does not beat it on amount. RMSE 0.133 in, CSI 0.82. HGB 0.141. IDW 0.209. Ridge 0.124 then MAE 0.049 vs 0.048 is noise, not a method. Do not chase 0.009 in RMSE. Do not re-fit. Fixture HGB does not rescue live.
 
